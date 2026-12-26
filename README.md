@@ -38,7 +38,7 @@ Música del juego por **Dark Funk Durcal** — [escúchalo en Spotify](https://o
 
 ## Apoya el juego
 
-Narco Wars lo hace una sola persona. Si te divierte, [invítame algo por PayPal](https://www.paypal.com/donate?business=drophlex%40gmail.com&currency_code=MXN&item_name=Apoyo%20a%20Narco%20Wars) y escríbeme a **drophlex@gmail.com** con lo que quieras ver en el juego. Las peticiones de quienes apoyan van primero.
+Narco Wars lo hace una sola persona. Si te divierte, [invítame algo por PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=drophlex%40gmail.com&item_name=Apoyo%20a%20Narco%20Wars&currency_code=MXN&no_shipping=1) y escríbeme a **drophlex@gmail.com** con lo que quieras ver en el juego. Las peticiones de quienes apoyan van primero.
 
 ---
 
